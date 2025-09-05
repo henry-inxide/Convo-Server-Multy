@@ -1,1 +1,3 @@
-tune open kiya ab teri ma chud gayi
+import tune_open_kiya_ab_teri_ma_chud_gayi
+import teri_,maka_bhosda
+import from flask teri maa chudi...
